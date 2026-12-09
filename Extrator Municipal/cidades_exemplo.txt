@@ -1,0 +1,12 @@
+# Lista de municípios para extração em lote
+# Formato: Cidade, UF
+Joinville, SC
+Curitiba, PR
+Campinas, SP
+Belo Horizonte, MG
+Caxias do Sul, RS
+Londrina, PR
+Maringa, PR
+Sao Paulo, SP
+Porto Alegre, RS
+Florianopolis, SC
